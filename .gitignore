@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/.kotlin/
+android/local.properties
+android/.idea/
+
+# Runtime artifacts
+*.dump
+DUMP/
+keys_*.json

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- HF 13.56 MHz -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/surface"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="高頻 HF（13.56 MHz）"
+                    android:textColor="@color/accent"
+                    android:textStyle="bold"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvHf"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="尚未偵測"
+                    android:textColor="@color/text"
+                    android:textSize="14sp"
+                    android:fontFamily="monospace" />
+
+                <Button
+                    android:id="@+id/btnHfDetect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="HF 偵測卡片" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- LF 125 kHz -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:cardBackgroundColor="@color/surface"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="低頻 LF / ID（125 kHz）"
+                    android:textColor="@color/accent"
+                    android:textStyle="bold"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvLf"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="尚未讀取"
+                    android:textColor="@color/text"
+                    android:textSize="14sp"
+                    android:fontFamily="monospace" />
+
+                <Button
+                    android:id="@+id/btnLfRead"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="實測低頻讀取（125 kHz ID 卡）" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- REVG / Chameleon（官方 ASCII 協議） -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:cardBackgroundColor="@color/surface"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="REVG 協議（Chameleon 虛擬卡）"
+                    android:textColor="@color/accent"
+                    android:textStyle="bold"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvRev"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="尚未初始化"
+                    android:textColor="@color/text"
+                    android:textSize="13sp"
+                    android:fontFamily="monospace" />
+
+                <Button
+                    android:id="@+id/btnRevInit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="REVG 初始化（SETTING=9）" />
+
+                <Button
+                    android:id="@+id/btnRevStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="讀狀態（CONFIG／UID／Slot／按鍵）" />
+
+                <Button
+                    android:id="@+id/btnRevOffline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="離線讀卡（OFFLINEREAD）" />
+
+                <Button
+                    android:id="@+id/btnRevIdentify"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="識別卡片（IDENTIFY）" />
+
+                <Button
+                    android:id="@+id/btnRevStore"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="寫回卡片（STORE）" />
+
+                <Button
+                    android:id="@+id/btnRevClear"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="清除本 Slot 偵測記錄（PCRCLEAR）" />
+
+                <Button
+                    android:id="@+id/btnRevClearAll"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="清除全部偵測記錄（PCRDETECTION=0）" />
+
+                <Button
+                    android:id="@+id/btnRevUid"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="寫入 UID（UID=&lt;hex&gt;）" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="注意：讀卡機進入 LF/ID 模式後，HF 指令可能暫無回應；需恢復 HF 模式時請將讀卡機重新插電（USB 重連）。"
+            android:textColor="@color/dim"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

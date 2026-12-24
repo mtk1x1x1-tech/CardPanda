@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_rw" android:icon="@drawable/ic_card" android:title="讀寫" />
+    <item android:id="@+id/nav_dual" android:icon="@drawable/ic_dual" android:title="雙頻" />
+    <item android:id="@+id/nav_dump" android:icon="@drawable/ic_dump" android:title="Dump" />
+    <item android:id="@+id/nav_log" android:icon="@drawable/ic_log" android:title="紀錄" />
+</menu>
